@@ -1,0 +1,9 @@
+{
+  "name": "logitracker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm install --prefix api && npm install --include=dev --prefix client && CI=false npm run build --prefix client",
+    "start": "node api/index.js"
+  }
+}
