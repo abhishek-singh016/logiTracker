@@ -20,7 +20,7 @@ const Login = () => {
   async function handleSubmission(event) {
     event.preventDefault();
 
-    const url = "https://logi-tracker-seven.vercel.app/api/v1/login";
+    const url = "/api/v1/createuser";
     const data = await fetch(url, {
       method: "POST",
       headers: {
