@@ -20,7 +20,7 @@ const Login = () => {
   async function handleSubmission(event) {
     event.preventDefault();
 
-    const url = "/api/v1/createuser";
+    const url = "/api/v1/login";
     const data = await fetch(url, {
       method: "POST",
       headers: {
